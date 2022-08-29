@@ -13,6 +13,11 @@ of all users and fellow DEVs.
       - [Register]
       - [Login]
       - [Logout]
+      - [List Dat(s)]
+      - [Read Dat]
+      - [Store Dat(s)]
+  - [Files]
+    - [Dat]
 
 [Home]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki
 [API]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API
@@ -20,3 +25,8 @@ of all users and fellow DEVs.
 [Register]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Register
 [Login]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Login
 [Logout]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Logout
+[List Dat(s)]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatList
+[Read Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatRead
+[Store Dat(s)]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatStore
+[Files]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files
+[Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files.Dat
