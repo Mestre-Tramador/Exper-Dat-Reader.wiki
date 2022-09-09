@@ -12,6 +12,8 @@ to handle its functions and data.
 ## Files Table of Contents
 
 - [Dat]
+- [Done Dat]
 
 [Article]: https://www.computerhope.com/jargon/f/file.htm
 [Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files.Dat
+[Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files.DoneDat
