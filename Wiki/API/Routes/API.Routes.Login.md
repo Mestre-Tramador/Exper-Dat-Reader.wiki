@@ -31,11 +31,27 @@ Try to authenticate a User on the system.
 ```json
 {
   "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJwYXNzd29yZCI6ImV4cGVyX3Bhc3N3b3JkIiwiZW1haWwiOiJ1c2VyQGV4cGVyLmNvbSJ9.8FIAGHu2bfHb689bK7AXSgN_ow_T8A5h9XAjkCH8lQE",
-  "token_type": "bearer"
+  "token_type": "bearer",
+  "user": {
+    "id": 99,
+    "name": "Matheus Mathias",
+    "email": "matheus.math@exper.com",
+    "creation": "2022-02-14 13:21:36"
+  }
 }
 ```
 
-Returns the JWT to be used on further requests.
+Returns the JWT to be used on further requests. It also give the User logged in.
+
+### 202
+
+```json
+{
+  "message": "Already logged in"
+}
+```
+
+If an attempt is made when a token is being used.
 
 ### 400
 

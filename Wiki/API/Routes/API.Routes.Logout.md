@@ -12,8 +12,14 @@ Logout from the system and revoke the current token.
 
 ## Response
 
-### 302
+### 200
 
-A redirection to the home page.
+```json
+{
+  "message": "Successful logout"
+}
+```
+
+Everything occurred normally and the token was revoked.
 
 [login]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Login
