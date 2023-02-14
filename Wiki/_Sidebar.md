@@ -13,6 +13,7 @@
       - [Delete Dat]
       - [List Done Dat(s)]
       - [Read Done Dat]
+      - [Read Last Done Dat]
       - [Create Done Dat]
       - [Delete Done Dat]
   - [Files]
@@ -32,6 +33,7 @@
 [Delete Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatDelete
 [List Done Dat(s)]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatList
 [Read Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatRead
+[Read Last Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatLast
 [Create Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatCreate
 [Delete Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatDelete
 [Files]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files

@@ -19,6 +19,7 @@ The list is alphabetically ordered.
 - [Logout]
 - [Read Dat]
 - [Read Done Dat]
+- [Read Last Done Dat]
 - [Register]
 - [Store Dat(s)]
 
@@ -32,5 +33,6 @@ The list is alphabetically ordered.
 [Logout]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Logout
 [Read Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatRead
 [Read Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatRead
+[Read Last Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatLast
 [Register]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Register
 [Store Dat(s)]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatStore
