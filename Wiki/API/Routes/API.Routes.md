@@ -22,6 +22,7 @@ The list is alphabetically ordered.
 - [Read Last Done Dat]
 - [Register]
 - [Store Dat(s)]
+- [Verify Authentication]
 
 [Create Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatCreate
 [Edit Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatEdit
@@ -36,3 +37,4 @@ The list is alphabetically ordered.
 [Read Last Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatLast
 [Register]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Register
 [Store Dat(s)]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DatStore
+[Verify Authentication]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Auth
