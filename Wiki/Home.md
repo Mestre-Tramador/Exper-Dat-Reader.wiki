@@ -10,6 +10,7 @@ of all users and fellow DEVs.
 - [Home]
   - [API]
     - [Routes]
+      - [Verify Auth]
       - [Register]
       - [Login]
       - [Logout]
@@ -23,6 +24,7 @@ of all users and fellow DEVs.
       - [Read Last Done Dat]
       - [Create Done Dat]
       - [Delete Done Dat]
+  - [App]
   - [Files]
     - [Dat]
     - [Done Dat]
@@ -30,6 +32,7 @@ of all users and fellow DEVs.
 [Home]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki
 [API]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API
 [Routes]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes
+[Verify Auth]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Auth
 [Register]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Register
 [Login]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Login
 [Logout]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.Logout
@@ -43,6 +46,7 @@ of all users and fellow DEVs.
 [Read Last Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatLast
 [Create Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatCreate
 [Delete Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/API.Routes.DoneDatDelete
+[App]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/App
 [Files]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files
 [Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files.Dat
 [Done Dat]: https://github.com/Mestre-Tramador/Exper-Dat-Reader/wiki/Files.DoneDat
